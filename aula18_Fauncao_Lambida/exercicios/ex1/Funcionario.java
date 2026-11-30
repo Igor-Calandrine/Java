@@ -1,7 +1,5 @@
 package aula18_Fauncao_Lambida.exercicios.ex1;
 
-import java.util.Comparator;
-
 public class Funcionario {
    private String nome;
    private double salario;
