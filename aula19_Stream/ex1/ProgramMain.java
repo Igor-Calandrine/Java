@@ -1,4 +1,4 @@
-package aula19_Stream.ex3;
+package aula19_Stream.ex1;
 
 import java.io.BufferedReader;
 import java.io.FileReader;

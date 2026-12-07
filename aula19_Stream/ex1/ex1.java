@@ -1,6 +1,6 @@
-package aula19_Stream.ex3;
+package aula19_Stream.ex1;
 
-public class ex3 {
+public class ex1 {
 /*
 Dados do exercício
 Crie uma classe Produto com os seguintes atributos:

@@ -23,12 +23,13 @@ public static void main(String[] args) {
    ?Mas se a Super Classe não tiver um atributo da Subclasse, claramente teremos um erro
 
 -InstanceOf
-   Instanceof verifica se um objeto pode ser uma instância de determinado tipo.
+   Verifica se um objeto é uma instância de determinada classe ou se é compatível com determinado tipo
+   É muito utilizado antes de realizar um downcasting, garantindo que o objeto possa ser convertido para o tipo desejado.
 
 *   if (account instanceof BusinessAccount) {
-      BusinessAccount business = (BusinessAccount) account;
-      business.loan(1000.0);
-   }
+*      BusinessAccount business = (BusinessAccount) account;
+*      business.loan(1000.0);
+*   }
 
 
 

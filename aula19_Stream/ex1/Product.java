@@ -1,4 +1,4 @@
-package aula19_Stream.ex3;
+package aula19_Stream.ex1;
 
 public class Product {
    private String name;
